@@ -1,0 +1,30 @@
+:root {
+    --cor-primaria: #18191b;
+    --cor-menus: #23539b;
+}
+
+
+.button-scroll-up {
+    transform: translateX(300px);
+    position: fixed;
+    background-color: #fff;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    padding: 20px;
+    font-size: 20px;
+    color: #fff;
+    bottom: 2rem;
+    right: 2rem;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+
+    &:hover {
+        border: 3px solid #000;
+    }
+}
+
+
+.button-scroll-up-show {
+    transform: translateX(0);
+    transition: transform 0.5s ease-in-out;
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechUpdated - Mundo Tecnológico</title>
+    <link rel="stylesheet" href="../styles/hardware-learning.css">
+    <link rel="icon" type="image/x-icon" href="../public/favIcon.png" <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+
+<body>
+    <header>
+        <img src="../assets/logo.png" alt="logo do site">
+
+        <a href="../index.html">VOLTAR</a>
+
+    </header>
+
+    <div class="container">
+
+
+        <div class="title">
+            <h1 id="hardware-console">Hardware de Consoles (Game Console Hardware)</h1>
+            <p>A arquitetura dos consoles modernos é uma fusão de design de PC de alto desempenho e otimização
+                de sistemas (SoC), focada em extrair a máxima performance para jogos com eficiência e velocidade.</p>
+        </div>
+        <div class="component-container">
+
+            <div class="component-card">
+                <h2>Unidade de Processamento Acelerado (APU)</h2>
+                <ul>
+                    <li><strong>Função:</strong> O coração do console. Um único chip que **integra a CPU e a GPU**,
+                        minimizando a latência
+                        (atraso) e maximizando a velocidade de comunicação entre os processadores.</li>
+                    <li><strong>CPU (Processador):</strong>
+                        <ul>
+                            <li><strong>Arquitetura:</strong> Usa a arquitetura **x86-64** (comumente baseada em AMD
+                                Zen), facilitando a portabilidade
+                                de jogos de PC.</li>
+                            <li><strong>Responsabilidade:</strong> Lógica do jogo, física, IA (Inteligência Artificial)
+                                e áudio.</li>
+                        </ul>
+                    </li>
+                    <li><strong>GPU (Gráficos):</strong>
+                        <ul>
+                            <li><strong>Arquitetura:</strong> Baseada em **AMD Radeon (RDNA)**, otimizada para gráficos
+                                de ponta e suporte a recursos
+                                como **Ray Tracing**.</li>
+                            <li><strong>Métrica-Chave:</strong> O poder é medido em **TFLOPS** (TeraFLOPS), que indica a
+                                capacidade de processamento gráfico.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Curiosidade:</strong> A APU é projetada com uma frequência de clock (velocidade)
+                        variável, permitindo que o console
+                        priorize o desempenho gráfico ou o processamento da CPU conforme a necessidade do jogo.</li>
+                </ul>
+                <div class="image-placeholder">
+                    <img src="https://files.tecnoblog.net/wp-content/uploads/2023/07/apu-amd-a10.jpg"
+                        alt="sistema apu de consoles">
+                </div>
+            </div>
+
+            <div class="component-card">
+                <h2>Memória Unificada (RAM de Alta Velocidade)</h2>
+                <ul>
+                    <li><strong>RAM (GDDR6):</strong> Memória de alta largura de banda e baixa latência (Low Latency),
+                        tipicamente **GDDR6**,
+                        originalmente usada apenas em placas de vídeo de PC.</li>
+                    <li><strong>Arquitetura Unificada:</strong> A CPU e a GPU compartilham o **mesmo pool de memória**.
+                        Isso elimina a necessidade
+                        de copiar dados entre a RAM do sistema (para CPU) e a VRAM (para GPU), aumentando drasticamente
+                        a eficiência.</li>
+                    <li><strong>Otimização:</strong> Essa arquitetura é crucial para as altas taxas de quadros e
+                        resoluções dos jogos modernos,
+                        permitindo que grandes volumes de texturas e dados sejam acessados rapidamente por ambos os
+                        processadores.</li>
+                    <li><strong>Curiosidade:</strong> A alta velocidade da GDDR6 é essencial para alimentar os núcleos
+                        Ray Tracing da GPU,
+                        permitindo reflexos e iluminação complexos em tempo real.</li>
+                </ul>
+                <div class="image-placeholder">
+                    <img src="https://preview.redd.it/dtrum3zqn5t51.png?width=1080&crop=smart&auto=webp&s=57b9f2691b1710c608c14096c4e0f5c974f77746"
+                        alt="Memória ram do ps5">
+                </div>
+            </div>
+
+            <div class="component-card">
+                <h2>Armazenamento (SSD Customizado Ultrarrápido)</h2>
+                <ul>
+                    <li><strong>Padrão:</strong> Utiliza um **SSD NVMe (Solid State Drive)** com um controlador de
+                        hardware dedicado e
+                        personalizado.</li>
+                    <li><strong>Velocidade:</strong> Atinge velocidades de leitura e escrita sequenciais que superam a
+                        maioria dos SSDs
+                        de PC de consumo, eliminando quase totalmente as telas de carregamento.</li>
+                    <li><strong>Tecnologia de I/O:</strong> O sistema de entrada/saída (I/O) personalizado permite o
+                        **streaming de assets**,
+                        onde dados são carregados diretamente do SSD para a memória, *apenas quando necessário*, em
+                        milissegundos.</li>
+                    <li><strong>Impacto no Jogo:</strong> Permite aos desenvolvedores criar mundos de jogo mais densos,
+                        grandes e sem emendas
+                        (seamless), pois o hardware pode carregar novos dados mais rápido do que o jogador consegue se
+                        mover.</li>
+                </ul>
+                <div class="image-placeholder">
+                    <img src="https://shop.sandisk.com/content/dam/store/en-us/assets/solutions/gaming-hub/playstaion/playstation-sn850p-float.png.thumb.1280.1280.png"
+                        alt="armazenamento ssd">
+                </div>
+            </div>
+
+            <div class="component-card">
+                <h2>Áudio 3D e Componentes Adicionais</h2>
+                <ul>
+                    <li><strong>Áudio 3D:</strong>
+                        <ul>
+                            <li><strong>Função:</strong> Um motor de áudio dedicado processa algoritmos complexos para
+                                criar **Som Espacial (Spatial Audio)**
+                                e **Áudio 3D Imersivo**.</li>
+                            <li><strong>Benefício:</strong> Permite ao jogador localizar a origem exata de sons (passos,
+                                tiros, chuva) em um espaço tridimensional,
+                                aumentando a imersão e a competitividade.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Refrigeração:</strong>
+                        <ul>
+                            <li><strong>Função:</strong> Sistema de resfriamento customizado (câmaras de vapor, metais
+                                líquidos ou grandes ventiladores) para
+                                manter a APU operando no seu pico de desempenho sem superaquecimento.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Resumo Portáteis (Bônus):</strong>
+                        <ul>
+                            <li>Consoles portáteis (como Nintendo Switch/Steam Deck) priorizam a **eficiência
+                                energética** e a **portabilidade**. Eles usam tipicamente um **SoC** baseado em ARM,
+                                assim como celulares, equilibrando poder e bateria.</li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="image-placeholder">
+                    <img src="https://t.ctcdn.com.br/Yn_RE9ZScm6SRfoBvZXlQITelMs=/1024x0/smart/i819101.png"
+                        alt="sistema de refrigeração">
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+
+    <footer>
+        <div class="credits-container">
+            <p>Desenvolvido por Pedro Brandão</p>
+        </div>
+    </footer>
+</body>
+
+
+</html>

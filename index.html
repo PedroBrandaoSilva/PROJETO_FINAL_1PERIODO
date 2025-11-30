@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechUpdated - Mundo Tecnológico</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/x-icon" href="./public/favIcon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<body>
+   
+    <header>
+        <img src="./assets/logo.png" alt="logo do site">
+        <div class="header-content">
+            <nav>
+                <ul>
+                    <li class="first-menu active"><a>INICIO</a></li>
+                    <li class="category first-menu"><a>CATEGORIAS
+                            <ul class="sub-menu ">
+                                <li><a href="./pages/hardware-pc.html">PC</a></li>
+                                <li><a href="./pages/hardware-mobile.html">MOBILE</a></li>
+                                <li><a href="./pages/hardware-console.html">CONSOLE</a></li>
+                            </ul>
+                        </a></li>
+                    <a href="./pages/noticias.html">
+                        <li class="first-menu">NOTÍCIAS</li>
+                    </a>
+                    <a href="./pages/hardware-learning.html">
+                        <li class="first-menu">HARDWARE-LEARNING</li>
+                    </a>
+                    <a href="./pages/mundo-gamer.html">
+                        <li class="first-menu">MUNDO-GAMER</li>
+                    </a>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="news">
+            <h2>Últimas atualizações importantes</h2>
+            <div class="carrousel" id="rss-carrousel">
+                <p>Carregando notícias...</p>
+            </div>
+        </div>
+
+        <div class="about-container">
+            <div class="about-text">
+                <h2>O SITE PERFEITO PARA QUEM AMA JOGOS E TECNOLOGIA</h2>
+                <p>A TechUpdated é o lugar ideal para quem vive conectado ao universo digital. Aqui, você encontra
+                    notícias atualizadas, análises, curiosidades, dicas e conteúdos exclusivos sobre tudo o que envolve
+                    tecnologia, informática e jogos.
+                    Do mundo dos lançamentos mais esperados aos avanços tecnológicos que estão moldando o futuro, nosso
+                    objetivo é trazer informação de qualidade de forma rápida, simples e direta.</p>
+            </div>
+        </div>
+
+
+        <div class="banners-container">
+            <div class="swiper myBannerSwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <a href="./pages/hardware-pc.html"><img src="./assets/computador.png" alt=""></a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="./pages/hardware-console.html"><img src="./assets/consoles.png" alt=""></a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="./pages/hardware-mobile.html"><img src="./assets/mobiles.png" alt=""></a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="./pages/mundo-gamer.html"><img src="./assets/games.png" alt=""></a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="./pages/noticias.html"><img src="./assets/tecnologias.png" alt=""></a>
+                    </div>
+
+                </div>
+
+                <!-- Pagination -->
+
+
+            </div>
+            <div class="swiper-pagination"></div>
+
+            <!-- Buttons -->
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </div>
+
+    </div>
+    <footer>
+        <p>Desenvolvido por Pedro Brandão</p>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="./scripts/scripts-index.js"></script>
+
+</html>
